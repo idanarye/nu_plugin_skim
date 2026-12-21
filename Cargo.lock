@@ -1924,7 +1924,7 @@ dependencies = [
 
 [[package]]
 name = "nu_plugin_skim"
-version = "0.32.0"
+version = "0.33.0"
 dependencies = [
  "ansi-to-tui",
  "clap",
